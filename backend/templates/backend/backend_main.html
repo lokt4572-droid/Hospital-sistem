@@ -1,0 +1,20 @@
+{% extends "hospital_app/layout.html" %}
+{% block title %} BACKEND {% endblock title %}
+
+{% block content %}
+        <div class="di1">
+            <h1><b> Patients </b></h1>
+            {% if backend %}
+                <ul>
+                    {% for i in backend%}
+                        <a href="{% url 'patients' i.id %}"><li>  {{ i.name }} | {{ i.illnes }} | {{ i.gender }}</li></a>.....|..... 
+                        <a href="{% url 'update' i.id %}"  ><button>update it </button>  </a>
+                        <a href="{% url 'delete' i.id %}" > <button> delete </button> </a>
+                        <br>
+                        <br>
+                    {% endfor %}
+                </ul>
+            {% else %}
+            <p> No Patients </p>
+            {% endif %}
+        </div>{% endblock %}

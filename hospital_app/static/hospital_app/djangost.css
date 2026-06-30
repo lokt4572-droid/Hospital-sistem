@@ -1,0 +1,142 @@
+h1{
+    color: black;
+    text-align: center;
+    position: sticky;
+    top: 0px;
+
+}
+
+#regbord{
+    font-style: italic;
+    border-style: solid;
+    text-align: center;
+    padding: 20px;
+    border-radius: 20px;
+    width: 200px;
+    height: 250px;
+    margin-left: auto;
+    margin-right: auto;
+    font-family: "consolas", sans-serif;
+    background-color: darkgray;
+    color: black;
+    font-size: 15px;
+}
+.register{
+    background-color: darkgrey;
+    width: 100px;
+    color: black;
+    
+}
+
+body{
+    background-image: url(images.jfif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+    margin: auto;
+}   
+
+.di1{
+    border-style: groove;
+    background-color: darkgray;
+    text-align: center;
+    padding: 50px;
+    width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 20px;
+    border-color: black;
+    gap: 60px;
+    
+}
+
+#p2{
+    font-size: medium;
+    font-style: italic;
+    line-height: 2;
+    
+}
+
+#snd{
+    width: 60px;
+
+}
+
+
+span{
+    color: red
+
+}
+
+
+
+
+.fa-youtube{
+    color: darkred;
+}
+
+main{
+    background-color:forestgreen;
+    width: 200vh;
+    border-top: 5px solid  green;
+    padding: 1px;
+    color: black;
+    
+    height: 80px;
+    position: fixed;
+    bottom: 0%;
+    left:0%;
+    justify-content: center;
+    align-items: center;
+   
+    
+    
+    
+}
+
+#ul1{
+    margin-left: auto;
+    margin-right: auto;
+    bottom: 0%;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    display: flex;
+}
+
+main #ul1 {list-style: none;
+    gap: 40px; 
+}
+
+main #ul1 li{
+    display: block;
+    font-family: "consolas", sans-serif ;
+}
+
+a{
+    display: inline-block;
+    transition: 0.3s;
+    text-decoration: none;
+}
+
+a:hover{
+    color: darkred;
+    text-decoration: none;
+    transform: scale(1.1);
+    
+}
+a:visited{
+    text-decoration: none;
+}
+
+.fa-user{
+    color: white;
+}
+
+.fa-face-smile{
+    color:darkgoldenrod;
+}
+
+.fa-gear{
+    color: grey
+}

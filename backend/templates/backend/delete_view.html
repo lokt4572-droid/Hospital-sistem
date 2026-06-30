@@ -1,0 +1,14 @@
+{% extends "hospital_app/layout.html" %}
+{% block title %}delete{% endblock title %}
+
+{% block content %}<h1 id="glav">Delete form id</h1>
+        <form id="regbord" method="post">
+            
+            <p id="p1"> Are you sure you wanna delete?
+                {{ patient.id }}<br>
+                {{ patient.name }}<br> </p>
+            {% csrf_token %}
+            <button  class="register" type="submit">delete</button>
+            
+        </form>
+{% endblock %}

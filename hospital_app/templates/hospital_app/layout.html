@@ -1,0 +1,55 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>{% block title%}{% endblock %} </title>
+        <meta author="doctor" content="Ahmad Azimov">
+        <meta charset="utf-8">
+        <link rel="stylesheet" href="{% static 'hospital_app/djangost.css' %}">
+        <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" rel="stylesheet">
+        
+
+    </head>
+    <body>
+        <aside>
+            {% block content %}
+            {% endblock content%}
+        </aside>
+        <main>
+            <ul id="ul1" style="color: green">
+                <li>
+                    <a href="{% url 'about' %}">
+                        <i class="fa-solid fa-face-smile"></i>
+                        about me
+                    </a>
+                </li><br>
+
+                 
+                <li>
+                    <a href="https://youtu.be/DLzxrzFCyOs?list=RDDLzxrzFCyOs&t=43">
+                        <i class="fa-brands fa-youtube"></i>
+                        youtube chanel
+                    </a>
+                </li><br>
+                <li>
+                    <a href="{% url 'registration' %}">
+                        <i class="fa-solid fa-user"></i>
+                        registration
+                    </a>
+                </li>
+                <li>
+                    <a href="{% url 'test' %}">
+                        test
+                    </a>
+                </li>
+                <li>
+                    <a href="{% url 'home1' %}">
+                        <i class="fa-solid fa-gear"></i>
+                        List
+                    </a>
+                </li>
+                
+            </ul> </main>
+    </body>
+</html>

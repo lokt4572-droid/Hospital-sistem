@@ -1,0 +1,23 @@
+{% extends "hospital_app/layout.html" %}
+{% block title %}{{ title }}{% endblock title %}
+
+{% block content %}<h1 id="glav"> {{ title }} </h1>
+        <form id="regbord" method="post">
+            <p id="p1">Please write your datas</p>
+            <span> {{ error }} </span>
+
+            {% csrf_token %}
+            <br>
+            {{ form.name }}<br>
+            <br>
+            {{ form.illnes }}<br>
+            <br>
+            {{ form.password }}<br>
+            <br>
+            {{ form.gender }}<br>
+            <br>
+            
+            <button  class="register" type="submit">send</button>
+            
+        </form>
+{% endblock %}

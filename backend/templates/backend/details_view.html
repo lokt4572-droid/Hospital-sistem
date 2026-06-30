@@ -1,0 +1,21 @@
+{% extends "hospital_app/layout.html" %}
+
+{% block title %} {{ patient.name }} {% endblock %}
+
+
+{% block content %}
+    <div class="di1">
+        {% csrf_token %}
+        
+        <h1> {{ patient.name }} </h1>
+        <br>
+        <h1> {{ patient.illnes }} </h1>
+        <br>
+        <h1> {{ patient.gender }} </h1>
+        <br>
+
+        <a href="{% url 'home1' %}" ><button class="register" > back to the list </button></a>
+    </div>        
+
+
+{% endblock %}
